@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lands</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="./index.html">
+                🌱 <span>Farmtrack</span>
+            </a>
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="lands.html">My Lands</a>
+            <a href="tracker.html">Tracker</a>
+            <a href="profit.html">Profit</a>
+            <a href="reports.html">Reports</a>
+        </div>
+        <button onclick="location.href='./lands.html'">+Add Land</button>
+    </nav>
+
+    <main>
+        <h1>My Lands</h1>
+        <p>Welcome to the My Lands page. Here you can view and manage all your lands, including details such as land name, area, soil type, crop, and irrigation information.</p>
+        <form class="land-form">
+            <label>
+                Land Name
+                <input type="text" name="landName" id="landName" required>
+            </label>
+
+            <label>
+                Area (hectares)
+                <input type="number" name="area" id="area" required>
+            </label>
+
+            <label>
+                Soil Type
+                <select name="soilType" id="soilType">
+                    <option value="loam">Loam</option>
+                    <option value="clay">Clay</option>
+                    <option value="sandy">Sandy</option>
+                </select>
+            </label>
+
+            <label>
+                Crop
+                <input type="text" name="crop" id="crop" required>
+            </label>
+
+            <label>
+                Irrigation
+                <input type="text" name="irrigation" id="irrigation">
+            </label>
+
+            <button type="submit">Save Land</button>
+        </form>
+        <div id="landsDisplay"></div>
+    </main>
+
+    <script src="./index.js"></script>
+
+    <footer>
+        <p>Farmtrack © 2026. All rights reserved.</p>
+    </footer>
+</body>
+</html>
