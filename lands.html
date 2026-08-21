@@ -26,38 +26,61 @@
 
     <main>
         <h1>My Lands</h1>
-        <p>Welcome to the My Lands page. Here you can view and manage all your lands, including details such as land name, area, soil type, crop, and irrigation information.</p>
+        <p>Welcome to the My Lands page. Here you can view and manage all your lands, including details such as land name, area, soil type and crop information.</p>
+        <h2 id="formTitle">Add New Land</h2>
         <form class="land-form">
             <label>
                 Land Name
-                <input type="text" name="landName" id="landName" required>
+                <input type="text" name="landName" id="landName" placeholder="e.g North Field" required>
             </label>
 
             <label>
                 Area (hectares)
-                <input type="number" name="area" id="area" required>
+                <input
+                    type="number"
+                    name="area"
+                    id="area"
+                    min="0.1"
+                    step="0.1"
+                    placeholder="Enter area"
+                    required
+                >
             </label>
 
             <label>
                 Soil Type
-                <select name="soilType" id="soilType">
-                    <option value="loam">Loam</option>
-                    <option value="clay">Clay</option>
-                    <option value="sandy">Sandy</option>
+                <select name="soilType" id="soilType" required>
+                    <option value="">Select soil type</option>
+                    <option value="Loam">Loam</option>
+                    <option value="Clay">Clay</option>
+                    <option value="Sandy">Sandy</option>
+                    <option value="Other">Other</option>
                 </select>
+
+                <input
+                    type="text"
+                    name="otherSoil"
+                    id="otherSoil"
+                    placeholder="Enter soil type"
+                    style="display: none;"
+                >
             </label>
 
             <label>
                 Crop
-                <input type="text" name="crop" id="crop" required>
+                <select name="crop" id="crop" required>
+                    <option value="">Select crop</option>
+                    <option value="wheat">Wheat</option>
+                    <option value="Maize">Maize</option>
+                    <option value="rice">Rice</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input type="text" name="othrcrop" id="otherCrop" placeholder="Enter crop name" style="display: none;">
             </label>
 
-            <label>
-                Irrigation
-                <input type="text" name="irrigation" id="irrigation">
-            </label>
-
-            <button type="submit">Save Land</button>
+            <button type="submit" id="landSubmit">Save Land</button>
+            <button type="button" id="cancelEdit" style="display:none">Cancel Edit</button>
         </form>
         <div id="landsDisplay"></div>
     </main>
