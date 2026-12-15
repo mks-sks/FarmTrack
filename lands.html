@@ -1,94 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lands</title>
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183f32">
+  <title>My Lands | FarmTrack</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/index.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-inner">
-            <a href="./index.html">
-                🌱 <span>Farmtrack</span>
-            </a>
-        </div>
-
-        <div class="nav-links">
-            <a href="dashboard.html">Dashboard</a>
-            <a href="lands.html">My Lands</a>
-            <a href="tracker.html">Tracker</a>
-            <a href="profit.html">Profit</a>
-            <a href="reports.html">Reports</a>
-        </div>
-        <button onclick="location.href='./lands.html'">+Add Land</button>
-    </nav>
-
-    <main>
-        <h1>My Lands</h1>
-        <p>Welcome to the My Lands page. Here you can view and manage all your lands, including details such as land name, area, soil type and crop information.</p>
-        <h2 id="formTitle">Add New Land</h2>
-        <form class="land-form">
-            <label>
-                Land Name
-                <input type="text" name="landName" id="landName" placeholder="e.g North Field" required>
-            </label>
-
-            <label>
-                Area (hectares)
-                <input
-                    type="number"
-                    name="area"
-                    id="area"
-                    min="0.1"
-                    step="0.1"
-                    placeholder="Enter area"
-                    required
-                >
-            </label>
-
-            <label>
-                Soil Type
-                <select name="soilType" id="soilType" required>
-                    <option value="">Select soil type</option>
-                    <option value="Loam">Loam</option>
-                    <option value="Clay">Clay</option>
-                    <option value="Sandy">Sandy</option>
-                    <option value="Other">Other</option>
-                </select>
-
-                <input
-                    type="text"
-                    name="otherSoil"
-                    id="otherSoil"
-                    placeholder="Enter soil type"
-                    style="display: none;"
-                >
-            </label>
-
-            <label>
-                Crop
-                <select name="crop" id="crop" required>
-                    <option value="">Select crop</option>
-                    <option value="wheat">Wheat</option>
-                    <option value="Maize">Maize</option>
-                    <option value="rice">Rice</option>
-                    <option value="Other">Other</option>
-                </select>
-
-                <input type="text" name="othrcrop" id="otherCrop" placeholder="Enter crop name" style="display: none;">
-            </label>
-
-            <button type="submit" id="landSubmit">Save Land</button>
-            <button type="button" id="cancelEdit" style="display:none">Cancel Edit</button>
-        </form>
-        <div id="landsDisplay"></div>
-    </main>
-
-    <script src="./index.js"></script>
-
-    <footer>
-        <p>Farmtrack © 2026. All rights reserved.</p>
-    </footer>
+<body data-page="lands">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><main id="main" class="loading" aria-live="polite">Loading FarmTrack…</main></div>
+  <noscript>FarmTrack requires JavaScript to manage your records.</noscript>
 </body>
 </html>
